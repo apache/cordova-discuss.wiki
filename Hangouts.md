@@ -7,7 +7,7 @@ Links for the hangout are typically posted to the dev@ mailing-list 15 minutes b
 Date | Video | Notes
 --- | --- | ---
 Aug 14, 2013 | [video](http://youtu.be/bnO7hkWkv5w) | [notes](http://goo.gl/8xL4m8)
-Jan 29, 2014 | [video](http://youtu.be/yvyPg_4J94E) | [notes](https://wiki.apache.org/cordova/2014%20Kickoff%20Hangout)
+Jan 29, 2014 | [video](http://youtu.be/yvyPg_4J94E) | [notes](https://docs.google.com/document/d/1_7CVq5JTbr3oFc8bCElQ_0OPr7y8Upd9KKsidhjKBSU/edit?usp=sharing)
 Mar 4, 2014 | [video](http://youtu.be/-2ewjFA_9C8) | -
 Apr 15, 2014  | [video](http://youtu.be/5lR1a8V_po0) | [notes](https://docs.google.com/document/d/1rHo-LXNNBnYVqEmLrZ35aEEmrcxVQX0TDWgoQGY2Jt4)
 June 10, 2014 | [video](https://www.youtube.com/watch?v=57MvuZctrOo) | [notes](https://docs.google.com/document/d/1EBsLaULePH_A-lN4iqnsYAGXf-vHhkykgdcFVMd6UPg)
