@@ -67,8 +67,6 @@ For chasing down problems, see NodeInspector.
 === Make File Changes ===
 Each git repository has a README file with instructions specific to the content of that repository. This should be the first file you look at in the repo. It will help you get oriented, and contains any special instructions.
 
-There is a [[StyleGuide|Style Guide]] containing coding conventions...
-
 Let's update the accelerometer documentation for the "watchPosition" function.
 
 The docs repository is organized with:
