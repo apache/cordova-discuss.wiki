@@ -28,9 +28,6 @@ $ cd cordova-x
 $ git remote add apache https://git-wip-us.apache.org/repos/asf/cordova-x.git
 }}}
 
-Here is a diagram of the repos and their flows:
-
-{{http://cordova.apache.org/wiki-images/contributor-git.png}}
 
 If you want to simply check out the source code and don't plan on making contributions, then you can skip !GitHub and clone directly from the Apache servers: {{{ $ git clone https://git-wip-us.apache.org/repos/asf/cordova-x.git }}}
 
