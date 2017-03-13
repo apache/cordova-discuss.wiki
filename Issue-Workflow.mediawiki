@@ -26,8 +26,6 @@ There are a few possible ways to provide a patch:
  * You could paste a diff to Jira (you won't get authorship if you do this)
  * You should '''always''' call out someone to review your changes. You can pick a reviewer from the  [[https://issues.apache.org/jira/browse/CB#selectedTab=com.atlassian.jira.plugin.system.project%3Acomponents-panel|component list]].
 
-== Git Workflow ==
-See also GitCommands.
 
 === Setting up your repository ===
 If you already have a git repository for the area where you'll be doing work, great, you can skip this step.
@@ -60,9 +58,6 @@ $ git branch
 * CB-1234
 }}}
 You can name the topic branch anything, but it makes sense to name it after the ticket. This topic branch is now isolated and branched off the history of your master branch.
-
-=== Debugging ===
-For chasing down problems, see NodeInspector.
 
 === Make File Changes ===
 Each git repository has a README file with instructions specific to the content of that repository. This should be the first file you look at in the repo. It will help you get oriented, and contains any special instructions.
