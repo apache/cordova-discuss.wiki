@@ -20,10 +20,11 @@ After a contributor has established a track record of quality changes and unders
 = Voting In a New Committer =
 
 * Committers & PMCs are different roles. Generally, we invite & vote to join both at the same time.
-* In general, Cordova follows [[http://community.apache.org/newcommitter.html|community.apache.org's New Committer]] guidelines. This document covers the details of starting voting threads, making account creation requests, and all that fun stuff.
+* In general, Cordova follows community.apache.org's New Committer guidelines: [[http://community.apache.org/newcommitter.html|http://community.apache.org/newcommitter.html]]. This document covers the details of starting voting threads, making account creation requests, and all that fun stuff.
 * If the vote passes:
 ** Notify board of vote results (if PMC offered): [[http://www.apache.org/dev/pmc.html#newpmc|http://www.apache.org/dev/pmc.html#newpmc]]
-** After 72 hours, send an offer to become a committer with @private CC'ed ([[http://community.apache.org/newcommitter.html#committer-invite-template|template]])
+** After 72 hours, send an offer to become a committer with @private CC'ed (template:
+ [[http://community.apache.org/newcommitter.html#committer-invite-template|template]])
 * If they accept:
 ** Add the committer to the [[who|Who's who wiki article]].
 ** The committer should be added to the PMC list on JIRA.
