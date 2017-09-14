@@ -10,6 +10,6 @@ Apache Cordova follows a MAJOR.MINOR.PATCH version schema.
 == deprecation philosophy ==
 All technology deprecates with time.
 
-> The ultimate purpose of PhoneGap is to cease to exist.
+<blockquote>The ultimate purpose of PhoneGap is to cease to exist.</blockquote>
 
--- "!PhoneGap Beliefs, Goals, and Philosophy" http://phonegap.com/2012/05/09/phonegap-beliefs-goals-and-philosophy/
+[http://phonegap.com/2012/05/09/phonegap-beliefs-goals-and-philosophy/ PhoneGap Beliefs, Goals, and Philosophy]
