@@ -24,7 +24,7 @@ Additionally, the crowdin-cli.jar file needs to be installed on the system.  Inf
 === crowdin.yaml ===
 By default, the crowdin-cli will look for a configuration file called crowdin.yaml.  For cordova, our crowdin.yaml file looks like this:
 
-{{{
+<source>
 project_identifier: cordova
 api_key: ____ourAPIkey________
 base_path: /home/<username>/git     #working copy path
@@ -40,13 +40,14 @@ files:
     translation: "/**/doc/%two_letters_code%/%original_file_name%"
     ignore: 
       - /.git
-}}}
+</source>
+
 It is recommended that Crowdin be pulled from a fork of the cordova-docs github project rather than directly from the main project.  This script grabs the markdown .md files from the docs/en/edge directory and pushes them into the Crowdin service for each of the lanuages that are available within crowdin.  For information on the api_key value, please email the crowdin project administrator: ldeluca@apache.org
 
 === github-crowdin.sh ===
 The github-crowdin.sh script is the script that is run to initiate the translation flow.  It is a custom script that first pushes any of the changed markdown files into crowdin.  It then searches through all of the languages from crowdin and downloads only those languages that are 100% translated.  Finally, it pushes the translated language files back into github.
 
-{{{
+<source>
 #!/bin/bash
 DOMAIN_NAME='http://api.crowdin.net'
 
@@ -118,11 +119,12 @@ do
    git commit -m "Lisa testing pulling in plugins for plugin: $i"
    git push origin
 done
-}}}
+</source>
+
 === Script output ===
 The script will print out the name of each file being downloaded
 
-{{{
+<source>
 Download: `/docs/zh/edge/cordova/accelerometer/accelerometer.clearWatch.md'
 Download: `/docs/zh/edge/cordova/accelerometer/accelerometer.getCurrentAcceleration.md'
 Download: `/docs/zh/edge/cordova/accelerometer/accelerometer.md'
@@ -328,32 +330,36 @@ Done with crowdin fix
 nothing to commit (working directory clean)
 Everything up-to-date
 ldeluca@ubuntu:~/git/cordova-docs$
-}}}
+</source>
+
 After running the github-crowdin.sh script, some common messages might include:
 
-{{{
+<source>
 Warning: Downloaded translations does not match current project configuration. Some of the resulted files will be omitted.
  - `docs/zh/README.md'
 Crowdin has internal caching mechanisms that prevents us from overload. Please try to download translations later.
-}}}
+</source>
+
 This message can be ignored.  It does not affect the downloaded files.  It simply means that that markdown file no longer exists.  Please open a JIRA issue and assign to Lisa DeLuca to let her know if you see this error.  Then the file can be removed from the crowdin file manager.
 
-{{{
+<source>
 A communication error occured: ""
 </FONT>
 </TD></TR>
 <TR><TD>
 <FONT face="Helvetica">
 The Web Server may be down, too busy, or experiencing other problems preventing it from responding to requests.  You may wish to try again at a later time.
-}}}
+</source>
+
 It is often the case where you will see a message that crowdin is down, like the one shown above.  In which case you'll need to wait until Crowdin is back up or email their support team at: __ mailto:support@crowdin.net __.  Alternatively, it could just mean that a manual build needs to be kicked off within the Crowdin tool.  Under Settings > Translation > click the button to build a fresh package.
 
 == Testing Translations ==
 Before performing a pull request it is recommended that each language be built locally and tested for accuracy.  To do this, run the following script
 
-{{{
+<source>
 ~/git/cordova-docs$ bin/generate ru edge
-}}}
+</source>
+
 ru in this case would run the Russian language.  See the cordova-docs documentation for more information on building the documentation.
 
 == Viewing Translations ==
