@@ -88,7 +88,7 @@ You can now delete your topic branch, because it is now merged into the main rep
 
 PLEASE delete your topic branch on github origin, as that will automatically close your pull request. Alternatively, from the github web interface you can close your pull request while leaving your topic branch present. The goal here is for pull requests to be closed after they are merged, so we don't end up with a bunch of pull requests that appear unresolved.
 
-<source></source>
+<source>
 $ git branch -d CB-1234
 $ git push origin --delete CB-1234
 </source>
