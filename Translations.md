@@ -1,0 +1,1 @@
+Content of this page was moved to https://github.com/apache/cordova-docs/blob/master/doc/translate.md
